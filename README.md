@@ -1,6 +1,6 @@
 <!-- Project details and screenshots follow geraldikem.com, which is the source of truth (GeraldIkem/gerald-ikem-site, src/data/ and src/assets/projects/). The images are kept in sync by .github/workflows/sync-project-images.yml. -->
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Gerald Ikem — Backend engineer. Payments now, machine learning next." />
+  <img src="assets/header.svg" width="100%" alt="Gerald Ikem — Software engineer. Payments now, machine learning next." />
 </p>
 
 <p align="center">
@@ -11,11 +11,11 @@
   <a href="#explore-the-projects"><strong>Explore the projects</strong></a>
 </p>
 
-**Hi, I'm Gerald Ikem; a backend engineer based in Woodbridge, near Toronto.** At **Payaza**, I build Java and Spring Boot services for payments, merchant onboarding, foreign-exchange rates, and back-office security. I also develop and maintain campaign websites for **Believer's LoveWorld**.
+**Hi, I'm Gerald Ikem; a software engineer based in Woodbridge, near Toronto.** At **Payaza**, I build Java and Spring Boot services for payments, merchant onboarding, foreign-exchange rates, and back-office security. I also build and maintain campaign web applications for **Believer's LoveWorld**.
 
-I'm studying part-time for a **Master of Computer Science at the University of Illinois Urbana-Champaign**, starting with Applied Machine Learning, after an **Honours BSc in Computer Science from York University**. My interests span **backend engineering, data science, and applied machine learning**. These projects bring those interests into apps people can explore and use. The full write-ups, with what was hard and how I fixed it, are on **[geraldikem.com](https://geraldikem.com/)**.
+I'm studying part-time for a **Master of Computer Science at the University of Illinois Urbana-Champaign**, starting with Applied Machine Learning, after an **Honours BSc in Computer Science from York University**. My interests span **full-stack software engineering, data science, and applied machine learning**. These projects bring those interests into apps people can explore and use. The full write-ups, with what was hard and how I fixed it, are on **[geraldikem.com](https://geraldikem.com/)**.
 
-**Open to backend roles, hybrid in the GTA or remote.** I'm looking for a backend or platform role on a team that runs serious systems, at a bank, a payments company or a large enterprise, ideally one where I can grow toward ML infrastructure. Authorized to work in Canada and the United States.
+**Open to software engineering roles, hybrid in the GTA or remote.** I'm looking for a software engineering role on a team that runs serious systems, at a bank, a payments company or a large enterprise, ideally one where I can grow toward ML infrastructure. Authorized to work in Canada and the United States.
 
 ## Now building
 
